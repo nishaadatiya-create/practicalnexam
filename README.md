@@ -106,8 +106,3 @@ python practicalexam.py
 
 ## By:       Nisah Amirali Adatiya
 ## Course :  AI ML & Data Science
-
-
-## ✅ Conclusion
-
-In this project i have should each and everything asked in the exam mostly i have done by my self in some expects i have taken help from AI Tools.
